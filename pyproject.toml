@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "agent"
+version = "0.1.0"
+description = "CrewAI 프로젝트"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.9.7 || >3.9.7,<4.0"
+crewai = "0.5.0"
+python-dotenv = "1.2.1"
+sqlalchemy = "^2.0.0"
+psycopg = {version = "^3.1.0", extras = ["binary"]}
+pydantic = "^2.0.0"
+openai = "^1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
